@@ -16,7 +16,7 @@ This project uses [metalsmith](http://www.metalsmith.io/) to build a single page
     nvm install
     ```
 
-4. Use `npm` to install dependenceis:
+4. Use `npm` to install dependencies:
 
     ```
     npm install
